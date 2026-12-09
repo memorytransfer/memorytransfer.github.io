@@ -120,17 +120,11 @@ img { max-width: 100%; height: auto; display: block; }
   text-align: center;
 }
 
-.venue-badge {
-  display: inline-block;
-  background: var(--accent);
-  color: #fff;
-  font-size: 12.5px;
+.paper-venue {
+  margin: 12px 0 0;
+  color: var(--text-primary);
+  font-size: clamp(20px, 3vw, 26px);
   font-weight: 600;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  padding: 4px 14px;
-  border-radius: 999px;
-  margin-bottom: 22px;
 }
 
 .paper-title {
