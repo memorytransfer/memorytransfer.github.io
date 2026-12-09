@@ -30,7 +30,7 @@
 <!-- ===================== HERO ===================== -->
 <header class="hero">
   <div class="container">
-    <!-- <p class="venue-badge">ICML 2026</p> -->
+    <p class="venue-badge">EMNLP 2026</p>
     <h1 class="paper-title">
       Memory Transfer Learning:<br />
       <span class="title-sub">How Memories are Transferred Across Domains <span style="white-space:nowrap">in Coding Agents</span></span>
@@ -669,15 +669,29 @@
     <p class="section-desc">If you find this work useful, please cite:</p>
     <div class="bibtex-block">
       <button class="copy-btn" onclick="copyBibtex()" id="copy-btn">Copy</button>
-      <pre id="bibtex-content">@misc{kim2026memorytransferlearningmemories,
-        title={Memory Transfer Learning: How Memories are Transferred Across Domains in Coding Agents}, 
-        author={Kangsan Kim and Minki Kang and Taeil Kim and Yanlai Yang and Mengye Ren and Sung Ju Hwang},
-        year={2026},
-        eprint={2604.14004},
-        archivePrefix={arXiv},
-        primaryClass={cs.AI},
-        url={https://arxiv.org/abs/2604.14004}, 
-  }</pre>
+      <pre id="bibtex-content">@inproceedings{kim-etal-2026-memory,
+    title = "Memory Transfer Learning: How Memories are Transferred Across Domains in Coding Agents",
+    author = "Kim, Kangsan  and
+      Kang, Minki  and
+      Kim, Taeil  and
+      Yang, Yanlai  and
+      Ren, Mengye  and
+      Hwang, Sung Ju",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Junyi Jessy  and
+      Elliott, Desmond",
+    booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.emnlp-main.2666/",
+    doi = "10.18653/2026.emnlp-main.2666",
+    pages = "60677--60697",
+    ISBN = "979-8-89176-459-0",
+    abstract = "Memory-based self-evolution has emerged as a promising paradigm for coding agents. However, existing approaches typically restrict memory utilization to homogeneous task domains, failing to leverage the shared infrastructural foundations, such as runtime environments and programming languages, that exist across diverse real-world coding problems. To address this limitation, we investigate Memory Transfer Learning (MTL) by harnessing a unified memory pool from heterogeneous domains. We evaluate performance across 6 coding benchmarks using four memory representations, ranging from concrete traces to abstract insights. Our experiments demonstrate that cross-domain memory improves average performance by 3.7{\%} over zero-shot setting and even outperforms the strongest self-evolving baseline, primarily by transferring meta-knowledge, such as validation routines, rather than task-specific code. Importantly, we find that abstraction dictates transferability; high-level insights generalize well, whereas low-level traces often induce negative transfer due to excessive specificity. Furthermore, we show that transfer effectiveness scales with the size of the memory pool, and memory can be transferred even between different models. Our work establishes empirical design principles for expanding memory utilization beyond single-domain silos."
+}</pre>
     </div>
   </div>
 </section>
