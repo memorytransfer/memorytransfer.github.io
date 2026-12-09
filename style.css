@@ -121,10 +121,10 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 .paper-venue {
-  margin: 12px 0 0;
-  color: var(--text-primary);
+  margin: 24px 0 0;
+  color: var(--accent-dark);
   font-size: clamp(20px, 3vw, 26px);
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .paper-title {
